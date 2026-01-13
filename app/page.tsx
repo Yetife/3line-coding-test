@@ -233,13 +233,13 @@ const SettingsRolesPage: React.FC = () => {
         <main className="flex-1 overflow-auto">
           <div className="max-w-7xl mx-auto p-6 lg:p-8">
             {/* Header */}
-            <div className="mb-6">
+            <div className="mb-6 mt-4 md:mt-0">
               <h1 className="text-[24px] md:text-[30px] font-semibold text-gray-900 mb-1">Settings</h1>
-              <p className="text-sm text-gray-600">Manage your team and preferences here.</p>
+              <p className="text-[14px] text-[#667085]">Manage your team and preferences here.</p>
             </div>
 
             {/* Tabs */}
-            <Tabs defaultValue="roles" className="space-y-6">
+            <Tabs defaultValue="roles" className="space-y-6 rounded-[8px] bb-white">
               <TabsList className="w-full justify-start overflow-x-auto flex-nowrap">
                 <TabsTrigger value="my-details">My details</TabsTrigger>
                 <TabsTrigger value="profile">Profile</TabsTrigger>
@@ -256,7 +256,7 @@ const SettingsRolesPage: React.FC = () => {
                 {/* User Roles Section */}
                 <section>
                   <div className="mb-6">
-                    <h2 className="text-lg font-semibold text-gray-900 mb-1">User Roles</h2>
+                    <h2 className="text-[18px] font-medium text-[#101828] mb-1">User Roles</h2>
                     <p className="text-sm text-gray-600">Update your roles details and information.</p>
                   </div>
 
@@ -413,9 +413,9 @@ const SettingsRolesPage: React.FC = () => {
                             <TableRow key={role.id}>
                               <TableCell className="font-medium">{role.name}</TableCell>
                               <TableCell>
-                                <Badge variant={role.type === 'DEFAULT' ? 'secondary' : 'default'}>
+                                <p className="text-[#667085] text-[14px]">
                                   {role.type}
-                                </Badge>
+                                </p>
                               </TableCell>
                               <TableCell className="text-gray-600">{role.dateCreated}</TableCell>
                               <TableCell>
